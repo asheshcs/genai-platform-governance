@@ -71,9 +71,8 @@ THEN CURRENT_USER_TAGS().clearance_level = 'high';
 .
 ├── README.md
 └── docs/
-    ├── access-governance-reference.md   # the full reference document (generic, illustrative)
-    ├── decision-matrix.md
-    └── implementation-checklist.md
+    └── access-governance-reference.md   # the full reference (three pillars, RLS/CLS,
+                                          # service principals, audit, decision matrix, checklist)
 ```
 
 The complete reference — three pillars, tag model, RLS/CLS, service principals, audit, decision matrix
